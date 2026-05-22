@@ -1,0 +1,6 @@
+{
+  "name": "Velmora LMS",
+  "description": "Premium Learning Management System for Velmora International Campus students, lecturers, and admins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
